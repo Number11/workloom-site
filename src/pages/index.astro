@@ -1,7 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
 import Section from '../components/Section.astro';
-import ReportCard from '../components/ReportCard.astro';
 import ToolsStrip from '../components/ToolsStrip.astro';
 import AudienceTiles from '../components/AudienceTiles.astro';
 import DeliverableCard from '../components/DeliverableCard.astro';
@@ -14,28 +13,19 @@ import { site } from '../data/site';
   title="WorkLoom — Lead-to-contract systems, profitability reporting, and automation for owner-operated businesses"
   description="Built for contractors, law firms, and Shopify stores by one person who shows you the spreadsheet. Start with a solution, or an audit if you don't know where to start."
 >
-  <!-- HERO -->
-  <section class="section bg-ink text-white">
-    <div class="container-site grid gap-14 lg:grid-cols-2 items-center">
-      <div class="flex flex-col gap-6">
-        <p class="eyebrow !text-copper-bright">Systems that make money for owner-operated businesses</p>
-        <h1 class="display max-w-[18ch]">If your tools don't talk to each other, who's doing the work in between?</h1>
-        <p class="text-lg md:text-xl text-mist max-w-[52ch]">Lead-to-contract systems, profitability reporting, and the automations between your tools — built for contractors, law firms, and Shopify stores by one person who shows you the spreadsheet.</p>
-        <div class="flex flex-wrap gap-3">
-          <a href="#solutions" class="btn-primary">Find your solution</a>
-          <a href="/audit" class="btn-secondary-dark">Start with an audit</a>
-        </div>
+  <!-- AUDIENCES (top of page) -->
+  <section id="solutions" class="bg-paper py-12 md:py-20 scroll-mt-20">
+    <div class="container-site">
+      <div class="flex flex-col gap-4 max-w-3xl mb-10">
+        <p class="eyebrow">Systems that make money for owner-operated businesses</p>
+        <h1 class="display">Four kinds of business. A built solution for each.</h1>
+        <p class="text-lg md:text-xl text-ink-soft max-w-[62ch]">Pick yours. Each page shows the system I install and what it replaces.</p>
       </div>
-      <div class="flex justify-center lg:justify-end"><ReportCard /></div>
+      <AudienceTiles />
     </div>
   </section>
 
   <ToolsStrip />
-
-  <!-- AUDIENCES -->
-  <Section id="solutions" eyebrow="Who it's for" title="Four kinds of business. A built solution for each." lede="Pick yours. Each page shows the system I install and what it replaces.">
-    <AudienceTiles />
-  </Section>
 
   <!-- AUDIT -->
   <Section id="audit" tone="warm">
